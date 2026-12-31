@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap');
+:root {
+    /* font-family */
+    --young-font: "Young Serif", serif;
+    --outfit-font: "Outfit", sans-serif;
+    --Gabarito-font: "Gabarito", sans-serif;
+    /* colors */
+    --Wenge-Brown: #5F564D;
+    --Brandy-Red: #854632;
+}
+body {
+    background-color: white;
+    margin: 0;
+}
+.desktop-img {
+    display: none;
+}
+.mobile-img {
+    width: 100%;
+}
+.page {
+    padding: 40px 32px;
+    background-color: white;
+
+}
+.page h1 {
+    margin-top: 0;
+    font-family: var(--young-font);
+    font-size: 36px;
+    color: #312E2C;
+    margin-bottom: 24px;
+}
+.page p {
+    font-family: var(--outfit-font);
+    font-size: 16px;
+    color: var(--Wenge-Brown);
+}
+.Preparation {
+    box-sizing: border-box;
+    background-color: #FFF7FB;
+    border-radius: 12px;
+    margin: 32px 0px;
+    width: 100%;
+    height: 196px;
+    padding: 24px;
+}
+.Preparation h4 {
+    color: #7A284E;
+    font-family: var(--outfit-font);
+    font-size: 20px;
+    margin-top: 0px;
+    margin-bottom: 16px;
+}
+.Preparation ul {
+    padding-left: 0px;
+    margin-left: 8px;
+}
+.Preparation li {
+    color: #7A284E;
+    font-size: 16px;
+    font-family: var(--outfit-font);
+    list-style-position: outside;
+    padding-left: 18px;
+    margin-left: 12px;
+    margin-bottom: 10px;
+}
+.Preparation li span {
+    color: var(--Wenge-Brown);
+}
+.words {
+    font-weight: bold;
+}
+.Ingredients {
+    margin: 32px 0px;
+}
+.Ingredients h3 {
+    color: var(--Brandy-Red);
+    font-family: var(--young-font);
+    font-size: 28px;
+    margin-bottom: 24px;
+}
+.Ingredients ul {
+    color: var(--Brandy-Red);
+    font-family: var(--outfit-font);
+    padding: 0;
+}
+.Ingredients ul li {
+    list-style-position: outside;
+    margin-left: 20px;
+    padding-left: 12px;
+    margin-bottom: 10px;
+}
+.Ingredients ul li span {
+    color: var(--Wenge-Brown);
+}
+.Instructions {
+    margin: 32px 0px;
+}
+.Instructions h3 {
+    color: var(--Brandy-Red);
+    font-family: var(--young-font);
+    font-size: 28px;
+    margin-bottom: 24px;
+}
+.Instructions ol {
+    color: var(--Brandy-Red);
+    padding: 0;
+    font-family: var(--Gabarito-font);
+}
+.Instructions ol li {
+    margin-left: 26px;
+    padding-left: 16px;
+    margin-bottom: 8px;
+}
+.Instructions ol li span {
+    color: var(--Wenge-Brown);
+}
+.sentence {
+    font-weight: bold;
+}
+.Nutrition {
+    margin: 32px 0px;
+}
+.Nutrition h3 {
+    font-family: var(--young-font);
+    font-size: 28px;
+    color: var(--Brandy-Red);
+}
+.Nutrition p {
+    font-family: var(--outfit-font);
+    font-size: 16px;
+    margin: 24px 0px;
+}
+.Nutrition table {
+    width: 100%;
+}
+.Nutrition table , td{
+    border-bottom: 1px solid #E3DDD7;
+    border-collapse: collapse;
+    color: var(--Wenge-Brown);
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+.Nutrition table tr td span {
+    font-weight: bold;
+    color: var(--Brandy-Red);
+}
+.padding-right {
+    padding-right: 32px;
+}
+.padding-left {
+    padding-left: 32px;
+}
+
+@media (min-width:433px) {
+    body {
+        background-color: #F3E5D7;
+    }
+    .page {
+        box-sizing: border-box;
+        margin: 100px auto;
+        width: 736px;
+        padding: 40px;
+        border-radius: 24px;
+    }
+    .desktop-img {
+        display: inline;
+        width: 656px;
+        height: 300px;
+        margin-bottom: 40px;
+    }
+    .mobile-img {
+        display: none;
+    }
+    
+
+}
